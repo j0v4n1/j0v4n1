@@ -26,7 +26,7 @@ Hi! I'm **Ivan Klimovskiy**, a **beginner full-stack developer** with a strong p
 
 ## 🚀 Featured Projects
 
-### 🔹 [Formula Design](https://formuladizaina.ru/)
+### 🔹 [Formula Design][(https://formuladizaina.ru/)](https://j0v4n1.github.io/formuladizaina.ru/)
 A commercial website built from scratch with full SEO optimization, hosting setup, and indexing for **Google & Yandex**.
 
 ### 🔹 [Cosmic Burger](https://ivanklimovskiy.github.io/react-burger/)
